@@ -3,11 +3,11 @@
 # MongoDB - Basic Commands
 
 To start manipulating your mongodb database, you need first to install **Mongo Shell** using this command:
-    brew install mongodb/brew/mongodb-community-shell
+    `brew install mongodb/brew/mongodb-community-shell`
 
 Then, you'll need to add the installation path to the PATH variable.
-    brew info mongodb/brew/mongodb-community-shell
-    nano ~/.bash_profile
+    `brew info mongodb/brew/mongodb-community-shell`
+    `nano ~/.bash_profile`
     
     More infos, on this link: https://www.pegaxchange.com/2017/06/17/mac-os-x-path-variable/
 Finally connect to the DB cluster using this command:

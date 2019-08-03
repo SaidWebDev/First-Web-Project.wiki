@@ -1,8 +1,8 @@
-_## This wiki summarises the basic mongo db commands_
+**##  This wiki summarises the basic mongo db commands**
 
 # MongoDB - Basic Commands
 
-##Saving Data
+## Saving Data
 
     db  //Tells you the current database
     show dbs  //shows the list of databases

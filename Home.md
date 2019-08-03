@@ -1,4 +1,4 @@
-**##  This wiki summarises the basic mongo db commands**
+## **  This wiki summarises the basic mongo db commands**
 
 # MongoDB - Basic Commands
 
